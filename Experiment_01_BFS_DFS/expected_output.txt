@@ -1,0 +1,4 @@
+BFS A B C D E G
+Path A C G
+DFS A B D F G
+Path A B D F G
